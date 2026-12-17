@@ -5,7 +5,6 @@
  * Description:       Lets Taika's AI assistants read and edit Yoast SEO titles, descriptions and social previews on posts and pages.
  * Version:           0.1.0
  * Requires at least: 6.9
- * Tested up to:      7.1
  * Requires PHP:      8.2
  * Requires Plugins:  jcore-taika
  * Author:            J&Co Digital Oy
