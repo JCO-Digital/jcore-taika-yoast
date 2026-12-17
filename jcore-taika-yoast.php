@@ -3,7 +3,7 @@
  * Plugin Name:       JCORE Taika Yoast
  * Plugin URI:        https://github.com/JCO-Digital/jcore-taika-yoast
  * Description:       Lets Taika's AI assistants read and edit Yoast SEO titles, descriptions and social previews on posts and pages.
- * Version:           0.2.0
+ * Version:           0.2.1
  * Requires at least: 6.9
  * Requires PHP:      8.2
  * Requires Plugins:  jcore-taika, wordpress-seo
@@ -24,7 +24,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // foonver rewrites this along with the header on every release.
-define( 'JCORE_TAIKA_YOAST_VERSION', '0.2.0' );
+define( 'JCORE_TAIKA_YOAST_VERSION', '0.2.1' );
 define( 'JCORE_TAIKA_YOAST_FILE', __FILE__ );
 define( 'JCORE_TAIKA_YOAST_PATH', plugin_dir_path( __FILE__ ) );
 define( 'JCORE_TAIKA_YOAST_URL', plugin_dir_url( __FILE__ ) );

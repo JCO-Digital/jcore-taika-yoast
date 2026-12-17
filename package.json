@@ -1,6 +1,6 @@
 {
   "name": "jcore-taika-yoast",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Lets Taika's AI assistants read and edit Yoast SEO titles, descriptions and social previews on posts and pages.",
   "author": "J&Co Digital Oy <support@jco.fi>",
   "license": "GPL-2.0-or-later",
