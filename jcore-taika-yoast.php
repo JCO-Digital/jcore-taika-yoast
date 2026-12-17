@@ -6,7 +6,7 @@
  * Version:           0.2.0
  * Requires at least: 6.9
  * Requires PHP:      8.2
- * Requires Plugins:  jcore-taika
+ * Requires Plugins:  jcore-taika, wordpress-seo
  * Author:            J&Co Digital Oy
  * Author URI:        https://jco.fi
  * License:           GPL-2.0-or-later

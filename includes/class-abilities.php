@@ -31,7 +31,9 @@ final class Abilities {
 	 * Registers the abilities. Hooked to `jcore_taika_register`.
 	 *
 	 * The module is always reported, so the gateway can tell the add-on is
-	 * installed; its abilities only while Yoast SEO is active.
+	 * installed; its abilities only while Yoast SEO is active. Requires Plugins
+	 * keeps Yoast active in normal use; this check covers a site that bypasses
+	 * it, such as a must-use or Composer-loaded setup.
 	 *
 	 * The last argument is the gateway tool. Its description is what the
 	 * gateway's clients read, so it names tools and stays untranslated.

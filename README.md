@@ -9,7 +9,7 @@ This file covers the repository and the development workflow. What the plugin do
 - PHP 8.2+
 - WordPress 6.9+
 - [jcore-taika](https://github.com/JCO-Digital/jcore-taika) 0.6.0+ (declared with `Requires Plugins`)
-- Yoast SEO, active on the site (checked at runtime)
+- Yoast SEO (declared with `Requires Plugins`, and checked again at runtime: the module still reports itself without it, but registers no abilities)
 - Node 22+ and [pnpm](https://pnpm.io/)
 - [Composer](https://getcomposer.org/) and [WP-CLI](https://wp-cli.org/) (WP-CLI is only needed for the translation targets)
 
